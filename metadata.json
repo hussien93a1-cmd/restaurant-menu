@@ -1,0 +1,6 @@
+{
+  "name": "Restaurant Landing",
+  "description": "An interactive restaurant landing page with an integrated admin dashboard for easy remote content management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
